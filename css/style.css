@@ -65,4 +65,12 @@ a {
     color: var(--color-black);
     border-color: var(--color-primary);
 }
+
+.header__nav-element {
+    padding: 0 25px;
+}
+
+.header__nav-element:last-child {
+    padding-right: 0;
+}
 /* e: header */
