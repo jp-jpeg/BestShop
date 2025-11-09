@@ -1,8 +1,8 @@
 * { box-sizing: border-box; }
 
 :root {
-    --font-primary: "Raleway", sans-serif;
-    --font-secondary: "Open Sans", sans-serif;
+    --font-raleway: "Raleway", sans-serif;
+    --font-open-sans: "Open Sans", sans-serif;
 
     --color-primary: #08A6E4;
     --color-primary-shadow: #07ACE629;
@@ -15,7 +15,7 @@
 }
 
 body {
-    font-family: var(--font-primary);
+    font-family: var(--font-raleway);
 }
   
 a {
@@ -41,7 +41,7 @@ a {
 }
 
 .logo {
-    font-family: var(--font-primary);
+    font-family: var(--font-raleway);
     font-size: 2rem;
     color: var(--color-primary);
     font-weight: 300;
@@ -74,3 +74,47 @@ a {
     padding-right: 0;
 }
 /* e: header */
+
+/* opening section */
+.opening {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.opening__content {
+    margin-top: 120px;
+    text-align: center;
+}
+
+.opening__title {
+    font-family: var(--font-raleway);
+    font-size: 3.0625rem;
+  }
+  
+  .opening__text {
+    margin-top: 20px;
+    margin-bottom: 40px;
+    font-weight: 500;
+  }
+  
+  .opening__image {
+    width: 100%;
+    height: auto;
+  }
+  
+  .btn {
+    display: inline-block;
+    color: var(--color-white);
+    font-weight: bold;
+  }
+
+  .btn-primary {
+    background-color: var(--color-primary);
+    border-radius: 40px;
+    box-shadow: 5px 10px 14px var(--color-primary-shadow);
+  }
+
+  .btn-large {
+    padding: 25px 160px
+  }
