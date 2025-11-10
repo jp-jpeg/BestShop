@@ -12,6 +12,8 @@
     --color-white: #ffffff;
     --color-grey: #A5A5A5;
     --color-light-grey: #F7F7F7;
+
+    --btn-small-height: 50px;
 }
 
 body {
@@ -118,6 +120,22 @@ a {
 .btn-large {
     padding: 25px 160px
 }
+
+.btn-small {
+    width:150px;
+    height: 50px;
+    font-size: 0.8125rem;
+    border-radius: 23px;
+}
+
+.btn-mid {
+    width:165px;
+    height: 50px;
+    font-size: 0.8125rem;
+    border-radius: 23px;
+}
+
+
 /* e: opening section */
 
 /* statistics */
@@ -343,3 +361,123 @@ a {
     margin-top: 55px;
 }
 /* e: features */
+
+/* pricing */
+.pricing {
+    margin: 100px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.pricing__title {
+    font-family: var(--font-raleway);
+    color: var(--color-black);
+    font-size: 2.25rem;
+    text-align: center;
+}
+  
+.pricing__boxes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;  
+}
+
+.pricing__box {
+    width: 372px;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid var(--accent-color);
+}
+
+.pricing__details {
+    margin-top: 34px;
+    margin-bottom: 60px;
+    text-align: center;
+}
+  
+.pricing__type {
+    font-size: 1.25rem;
+    font-family: var(--font-raleway);
+    font-weight: 700;
+}
+  
+.pricing__price {
+    font-size: 2.875rem;
+    font-family: var(--font-open-sans);
+    font-weight: 300;
+    margin-top: 25px;
+    color: var(--accent-color);
+}
+  
+.pricing__limited {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 0.75rem;
+    font-family: var(--font-raleway);
+    font-weight: 700;
+}
+
+.pricing__items {
+    text-align: center;
+}
+  
+.pricing__item {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+  
+.pricing__item::before {
+    content: "";
+    width: 11px;
+    height: 11px;
+    display: inline-block;
+    margin-right: 10px;
+    background-image: url("../images/Checkmark-2.svg");
+}
+  
+.pricing__item--not::before {
+    background-image: url("../images/Close.svg");
+}
+
+.pricing__box .btn {
+    position: relative;
+    top: calc(var(--btn-small-height)*0.5);
+    background-color: var(--accent-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.pricing__box--basic {
+    --accent-color: var(--color-red);
+}
+   
+.pricing__box--basic .pricing__price {
+     margin-bottom: 30px;
+}
+
+.pricing__box--professional {
+    --accent-color: var(--color-primary);
+    width: 405px;
+    margin: 0 40px;
+    box-shadow: 5px 1px 27px var(--color-primary-shadow);
+}
+  
+.pricing__box--professional .pricing__type {
+    font-size: 1.3125rem;
+}
+  
+.pricing__box--professional .pricing__item {
+    margin-bottom: 25px;
+}
+
+.pricing__box--premium {
+    --accent-color: var(--color-green);
+}
+/* e:pricing */
